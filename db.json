@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Pepperoni Pizza",
+      "price": 299,
+      "img": "https://media.istockphoto.com/id/521403691/photo/hot-homemade-pepperoni-pizza.jpg",
+      "desc": "Hot fresh pizza with cheese & pepperoni"
+    },
+    {
+      "id": "2",
+      "name": "Margherita Pizza",
+      "price": 249,
+      "img": "https://images.unsplash.com/photo-1601924578333-4f4d0f8c3d0b",
+      "desc": "Classic pizza with mozzarella & basil"
+    }
+  ],
+  "cart": [
+    {
+      "id": "50a8",
+      "name": "Pepperoni Pizza",
+      "price": 299,
+      "qty": 1
+    },
+    {
+      "id": "c429",
+      "name": "Veggie Pizza",
+      "price": 249,
+      "qty": 1
+    }
+  ]
+}
